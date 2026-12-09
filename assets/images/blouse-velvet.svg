@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf3e3"/>
+      <stop offset="100%" stop-color="#eadbc0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e9c87c"/>
+      <stop offset="100%" stop-color="#9e7429"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="944" fill="none" stroke="#5a0f1f" stroke-width="2" opacity="0.35"/>
+  <!-- Deep Maroon Velvet Backless/Tassel Blouse -->
+  <path d="M240 295 L325 265 Q400 420 475 265 L560 295 L615 480 L535 505 L500 415 L485 655 L315 655 L300 415 L265 505 L185 480 Z" fill="#5a0f1f" stroke="url(#gold)" stroke-width="4"/>
+  <path d="M345 360 L455 360 M360 440 L440 440" stroke="url(#gold)" stroke-width="3"/>
+  <circle cx="345" cy="360" r="7" fill="#d8b46a"/><circle cx="455" cy="360" r="7" fill="#d8b46a"/>
+  <path d="M400 440 L385 520 M400 440 L415 520" stroke="url(#gold)" stroke-width="2.5"/>
+  <circle cx="385" cy="530" r="8" fill="#d8b46a"/><circle cx="415" cy="530" r="8" fill="#d8b46a"/>
+  <text x="400" y="910" text-anchor="middle" fill="#5a0f1f" font-family="Georgia, serif" font-size="22" letter-spacing="4">MAROON VELVET BLOUSE</text>
+  <text x="400" y="942" text-anchor="middle" fill="#8c6420" font-family="sans-serif" font-size="13" letter-spacing="3">PLACEHOLDER STUDIO PREVIEW</text>
+</svg>

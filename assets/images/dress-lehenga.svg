@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4b0c1a"/>
+      <stop offset="100%" stop-color="#28050d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6e1ad"/>
+      <stop offset="50%" stop-color="#d8b46a"/>
+      <stop offset="100%" stop-color="#9e762d"/>
+    </linearGradient>
+    <linearGradient id="skirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c152b"/>
+      <stop offset="100%" stop-color="#480916"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="944" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.55"/>
+  <!-- Bridal Lehenga Silhouette -->
+  <path d="M350 220 L450 220 L460 325 L340 325 Z" fill="#6a1225" stroke="url(#gold)" stroke-width="3"/>
+  <path d="M336 375 L464 375 L640 835 Q400 890 160 835 Z" fill="url(#skirt)" stroke="url(#gold)" stroke-width="2.5"/>
+  <path d="M185 775 Q400 835 615 775 L640 835 Q400 895 160 835 Z" fill="url(#gold)" opacity="0.9"/>
+  <!-- Dupatta Veil -->
+  <path d="M345 225 C210 270 180 480 195 700" fill="none" stroke="#f5deb0" stroke-width="5" stroke-dasharray="10 6" opacity="0.65"/>
+  <g fill="none" stroke="url(#gold)" stroke-width="1.5" opacity="0.5">
+    <path d="M360 390 L240 770"/><path d="M385 390 L325 785"/><path d="M415 390 L475 785"/><path d="M440 390 L560 770"/>
+  </g>
+  <text x="400" y="920" text-anchor="middle" fill="#faf3e3" font-family="Georgia, serif" font-size="22" letter-spacing="4" opacity="0.85">MAHARANI BRIDAL LEHENGA</text>
+  <text x="400" y="950" text-anchor="middle" fill="#d8b46a" font-family="sans-serif" font-size="13" letter-spacing="3" opacity="0.75">PLACEHOLDER STUDIO PREVIEW</text>
+</svg>

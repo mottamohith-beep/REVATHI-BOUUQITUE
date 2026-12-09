@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c0b16"/>
+      <stop offset="100%" stop-color="#5a0f1f"/>
+    </linearGradient>
+    <linearGradient id="ivorySilk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffaf0"/>
+      <stop offset="60%" stop-color="#faf3e3"/>
+      <stop offset="100%" stop-color="#e5d5b5"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7e2b0"/>
+      <stop offset="100%" stop-color="#b48a3e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="944" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.55"/>
+  <!-- Ivory Anarkali -->
+  <path d="M350 205 L450 205 L475 355 L610 830 Q400 880 190 830 L325 355 Z" fill="url(#ivorySilk)" stroke="url(#gold)" stroke-width="3"/>
+  <path d="M365 210 L400 280 L435 210" fill="none" stroke="#5a0f1f" stroke-width="4"/>
+  <path d="M210 790 Q400 845 590 790 L610 830 Q400 885 190 830 Z" fill="url(#gold)"/>
+  <g stroke="#d8b46a" stroke-width="1.4" opacity="0.7" fill="none">
+    <path d="M355 360 L265 785"/><path d="M385 365 L350 795"/><path d="M415 365 L450 795"/><path d="M445 360 L535 785"/>
+  </g>
+  <text x="400" y="920" text-anchor="middle" fill="#faf3e3" font-family="Georgia, serif" font-size="22" letter-spacing="4" opacity="0.85">IVORY ZARDOSI ANARKALI</text>
+  <text x="400" y="950" text-anchor="middle" fill="#d8b46a" font-family="sans-serif" font-size="13" letter-spacing="3" opacity="0.75">PLACEHOLDER STUDIO PREVIEW</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4e0c1b"/>
+      <stop offset="100%" stop-color="#2c060f"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7e2b0"/>
+      <stop offset="50%" stop-color="#d8b46a"/>
+      <stop offset="100%" stop-color="#9e7429"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="944" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.55"/>
+  <!-- Ornate Designer Blouse -->
+  <path d="M235 300 L315 270 Q400 375 485 270 L565 300 L615 470 L530 495 L505 420 L485 650 Q400 675 315 650 L295 420 L270 495 L185 470 Z" fill="#6b1326" stroke="url(#gold)" stroke-width="5"/>
+  <!-- Zardosi Neck & Sleeve Motif -->
+  <path d="M315 270 Q400 390 485 270" fill="none" stroke="url(#gold)" stroke-width="12"/>
+  <circle cx="400" cy="495" r="56" fill="none" stroke="url(#gold)" stroke-width="3" stroke-dasharray="6 5"/>
+  <circle cx="400" cy="495" r="24" fill="none" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M195 450 L275 475 M525 475 L605 450" stroke="url(#gold)" stroke-width="10"/>
+  <text x="400" y="910" text-anchor="middle" fill="#faf3e3" font-family="Georgia, serif" font-size="22" letter-spacing="4" opacity="0.85">ZARDOSI BRIDAL BLOUSE</text>
+  <text x="400" y="942" text-anchor="middle" fill="#d8b46a" font-family="sans-serif" font-size="13" letter-spacing="3" opacity="0.75">PLACEHOLDER STUDIO PREVIEW</text>
+</svg>

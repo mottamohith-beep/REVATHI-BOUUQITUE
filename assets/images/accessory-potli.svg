@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf3e3"/>
+      <stop offset="100%" stop-color="#eadbc0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3d896"/>
+      <stop offset="100%" stop-color="#a57b2f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="944" fill="none" stroke="#5a0f1f" stroke-width="2" opacity="0.3"/>
+  <!-- Pearl & Gold Drawstring Handle -->
+  <path d="M295 360 C275 185 525 185 505 360" fill="none" stroke="url(#gold)" stroke-width="10" stroke-dasharray="12 10"/>
+  <!-- Velvet Potli Pouch -->
+  <path d="M285 375 Q400 410 515 375 L580 595 Q590 735 400 755 Q210 735 220 595 Z" fill="#5a0f1f" stroke="url(#gold)" stroke-width="5"/>
+  <path d="M250 560 Q400 620 550 560" fill="none" stroke="url(#gold)" stroke-width="4"/>
+  <circle cx="400" cy="545" r="44" fill="none" stroke="url(#gold)" stroke-width="3" stroke-dasharray="6 4"/>
+  <text x="400" y="910" text-anchor="middle" fill="#5a0f1f" font-family="Georgia, serif" font-size="22" letter-spacing="4">ZARI BRIDAL POTLI CLUTCH</text>
+  <text x="400" y="942" text-anchor="middle" fill="#8c6420" font-family="sans-serif" font-size="13" letter-spacing="3">PLACEHOLDER STUDIO PREVIEW</text>
+</svg>

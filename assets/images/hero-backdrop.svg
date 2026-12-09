@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bg" cx="68%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#7c192d"/>
+      <stop offset="55%" stop-color="#4e0c1b"/>
+      <stop offset="100%" stop-color="#29050d"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3dca4"/>
+      <stop offset="50%" stop-color="#d8b46a"/>
+      <stop offset="100%" stop-color="#9e7a34"/>
+    </linearGradient>
+    <pattern id="jali" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M30 0 L60 30 L30 60 L0 30 Z" fill="none" stroke="#d8b46a" stroke-opacity="0.08" stroke-width="1"/>
+      <circle cx="30" cy="30" r="8" fill="none" stroke="#d8b46a" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#jali)"/>
+  <g opacity="0.22" stroke="url(#gold)" fill="none">
+    <circle cx="840" cy="380" r="300" stroke-width="1.2"/>
+    <circle cx="840" cy="380" r="245" stroke-width="0.8" stroke-dasharray="6 8"/>
+    <circle cx="840" cy="380" r="190" stroke-width="1"/>
+    <path d="M840 60 C910 180 1040 310 1160 380 C1040 450 910 580 840 700 C770 580 640 450 520 380 C640 310 770 180 840 60Z" stroke-width="0.9"/>
+  </g>
+  <path d="M0 720 Q300 640 620 710 T1200 670 L1200 800 L0 800 Z" fill="#23040b" opacity="0.55"/>
+</svg>

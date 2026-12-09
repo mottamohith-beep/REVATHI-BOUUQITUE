@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c0914"/>
+      <stop offset="100%" stop-color="#6b1426"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7e2b0"/>
+      <stop offset="50%" stop-color="#d8b46a"/>
+      <stop offset="100%" stop-color="#a88136"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b1930"/>
+      <stop offset="55%" stop-color="#5a0f1f"/>
+      <stop offset="100%" stop-color="#3b0712"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="944" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.55"/>
+  <path d="M120 972 L120 260 Q400 70 680 260 L680 972" fill="none" stroke="url(#gold)" stroke-width="2.5" opacity="0.45"/>
+  <!-- Draped Kanjeevaram Saree Silhouette -->
+  <path d="M350 220 L450 220 L470 340 L330 340 Z" fill="url(#silk)" stroke="url(#gold)" stroke-width="3"/>
+  <path d="M330 340 Q400 370 470 340 L585 830 Q400 885 215 830 Z" fill="url(#silk)"/>
+  <path d="M340 230 C270 350 250 560 225 815" fill="none" stroke="url(#gold)" stroke-width="14" opacity="0.85"/>
+  <path d="M215 785 Q400 845 585 785 L595 830 Q400 890 205 830 Z" fill="url(#gold)"/>
+  <g stroke="#faf3e3" stroke-opacity="0.35" fill="none" stroke-width="1.5">
+    <path d="M365 380 L310 785"/><path d="M395 385 L370 795"/><path d="M425 385 L435 795"/><path d="M455 380 L505 785"/>
+  </g>
+  <text x="400" y="920" text-anchor="middle" fill="#faf3e3" font-family="Georgia, serif" font-size="22" letter-spacing="4" opacity="0.85">KANJEEVARAM SILK SAREE</text>
+  <text x="400" y="950" text-anchor="middle" fill="#d8b46a" font-family="sans-serif" font-size="13" letter-spacing="3" opacity="0.75">PLACEHOLDER STUDIO PREVIEW</text>
+</svg>

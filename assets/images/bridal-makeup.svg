@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e0c1b"/>
+      <stop offset="100%" stop-color="#2b050d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fae5b4"/>
+      <stop offset="50%" stop-color="#d8b46a"/>
+      <stop offset="100%" stop-color="#9e7429"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="944" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.55"/>
+  <!-- Stylized Bridal Portrait & Maang Tikka -->
+  <ellipse cx="400" cy="460" rx="140" ry="180" fill="#e5b899" stroke="url(#gold)" stroke-width="3"/>
+  <path d="M250 430 Q400 220 550 430 Q575 260 400 215 Q225 260 250 430 Z" fill="#23080e"/>
+  <path d="M400 245 L400 330" stroke="url(#gold)" stroke-width="5"/>
+  <circle cx="400" cy="340" r="16" fill="url(#gold)" stroke="#5a0f1f" stroke-width="3"/>
+  <circle cx="400" cy="390" r="9" fill="#8b1930"/>
+  <path d="M325 435 Q352 418 375 435 M425 435 Q448 418 475 435" fill="none" stroke="#23080e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M360 545 Q400 575 440 545 Q400 560 360 545 Z" fill="#8b1930"/>
+  <!-- Bridal Veil Arch -->
+  <path d="M180 760 Q240 240 400 180 Q560 240 620 760" fill="none" stroke="url(#gold)" stroke-width="8" opacity="0.8"/>
+  <text x="400" y="910" text-anchor="middle" fill="#faf3e3" font-family="Georgia, serif" font-size="22" letter-spacing="4" opacity="0.85">ROYAL BRIDAL MAKEUP</text>
+  <text x="400" y="942" text-anchor="middle" fill="#d8b46a" font-family="sans-serif" font-size="13" letter-spacing="3" opacity="0.75">PLACEHOLDER STUDIO PREVIEW</text>
+</svg>

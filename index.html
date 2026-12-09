@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>REVATHI – Boutique &amp; Beauty Studio</title>
+  <meta name="description" content="Step inside REVATHI – Boutique & Beauty Studio. Explore our glowing maroon-and-gold 3D showroom for designer dresses, sarees, and enter our luxury Beauty Parlour." />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon-DuOkojdu.svg" />
+  <link rel="canonical" href="https://revathi-boutique.netlify.app/" />
+
+  <!-- Open Graph / Social Preview (Gallery Image) -->
+  <meta property="og:title" content="REVATHI – Boutique &amp; Beauty Studio" />
+  <meta property="og:description" content="Heirloom Kanjeevaram sarees, bespoke bridal blouses, designer chudithars, and Ayurvedic beauty rituals in an interactive 3D luxury studio." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./assets/images/g1.jpg-1200w.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="REVATHI – Boutique &amp; Beauty Studio" />
+  <meta name="twitter:description" content="Interactive 3D Boutique &amp; Beauty Parlour Experience." />
+  <meta name="twitter:image" content="./assets/images/g1.jpg-1200w.webp" />
+
+  <!-- Fonts: Cormorant Garamond (Display) + Jost (UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <script type="module" crossorigin src="./assets/main-1GCvpfPU.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/gsap-vendor-CWHrmnoq.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-BYaGfYe0.css">
+</head>
+<body>
+  <!-- =====================================================================
+       PREMIUM LOADING SCREEN (Gold Monogram + Progress Bar)
+       ===================================================================== -->
+  <div id="app-loader" class="loader-overlay" role="status" aria-label="Loading REVATHI Boutique & Beauty Studio">
+    <div class="loader-inner">
+      <div class="loader-monogram" aria-hidden="true">
+        <svg viewBox="0 0 140 140" class="monogram-svg">
+          <circle cx="70" cy="70" r="64" class="monogram-ring outer" />
+          <circle cx="70" cy="70" r="54" class="monogram-ring inner" />
+          <path d="M70 10 L76 22 L70 28 L64 22 Z" class="monogram-crown" />
+          <text x="70" y="88" text-anchor="middle" class="monogram-letter">R</text>
+        </svg>
+      </div>
+      <p class="loader-brand">REVATHI</p>
+      <p class="loader-sub">Boutique &amp; Beauty Studio</p>
+      <div class="loader-progress-track">
+        <div id="loader-progress-bar" class="loader-progress-fill"></div>
+      </div>
+      <p id="loader-status-text" class="loader-percent">Preparing Showroom… 0%</p>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       NAVIGATION BAR
+       ===================================================================== -->
+  <header id="site-header" class="site-header">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#home" class="brand-logo" data-nav-target="home">
+        <span class="brand-crest" aria-hidden="true">R</span>
+        <span class="brand-text">
+          <strong>REVATHI</strong>
+          <small>Boutique &amp; Beauty Studio</small>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="desktop-nav">
+        <li><a href="#home" data-nav-target="home">Home</a></li>
+        <li><a href="#gallery" data-nav-target="gallery">Gallery</a></li>
+        <li><a href="#virtual-store" data-nav-target="boutique">Boutique</a></li>
+        <li><a href="#virtual-store" data-nav-target="parlour">Beauty Parlour</a></li>
+        <li><a href="#about" data-nav-target="about">About Us</a></li>
+        <li><a href="#contact" data-nav-target="contact">Contact</a></li>
+        <li><a href="#booking" class="nav-cta-pill" data-nav-target="booking">WhatsApp Booking</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="cart-toggle-btn" class="cart-btn" type="button" aria-label="Open Shopping Cart" aria-controls="cart-drawer" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span id="cart-count-badge" class="cart-badge">0</span>
+        </button>
+
+        <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+      <ul>
+        <li><a href="#home" data-nav-target="home">Home</a></li>
+        <li><a href="#gallery" data-nav-target="gallery">Gallery</a></li>
+        <li><a href="#virtual-store" data-nav-target="boutique">3D Boutique</a></li>
+        <li><a href="#virtual-store" data-nav-target="parlour">3D Beauty Parlour</a></li>
+        <li><a href="#about" data-nav-target="about">About Us</a></li>
+        <li><a href="#contact" data-nav-target="contact">Contact</a></li>
+        <li><a href="#booking" data-nav-target="booking" class="mobile-wa-link">WhatsApp Booking</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =====================================================================
+         HERO: SINGLE MODEL PICTURE IN ARCH GOLD FRAME + GOLD DUST PARTICLES
+         (Video runway is disabled reversibly via features.runway = false)
+         ===================================================================== -->
+    <section id="home" class="hero-section" aria-label="REVATHI Boutique and Beauty Studio Hero">
+      <div class="hero-backdrop-glow" aria-hidden="true"></div>
+      <canvas id="hero-particles-canvas" class="hero-particles-canvas" aria-hidden="true"></canvas>
+
+      <button id="hero-skip-btn" class="hero-skip-btn" type="button">
+        Skip intro ↓
+      </button>
+
+      <div class="container hero-layout">
+        <!-- Centered / Foreground Arch Frame & Model Cutout -->
+        <div class="hero-model-stage" id="hero-model-stage">
+          <div class="hero-arch-halo" aria-hidden="true">
+            <div class="hero-gold-sweep" aria-hidden="true"></div>
+          </div>
+          <div class="hero-arch-frame" id="hero-model-wrap">
+            <img
+              id="hero-model-img"
+              class="hero-model-cutout"
+              src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgMTAwMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM0ZTBjMWIiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMmIwNTBkIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJnb2xkIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNmYWU1YjQiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1MCUiIHN0b3AtY29sb3I9IiNkOGI0NmEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjOWU3NDI5Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjEwMDAiIGZpbGw9InVybCgjYmcpIi8+CiAgPHJlY3QgeD0iMjgiIHk9IjI4IiB3aWR0aD0iNzQ0IiBoZWlnaHQ9Ijk0NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2dvbGQpIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9IjAuNTUiLz4KICA8IS0tIFN0eWxpemVkIEJyaWRhbCBQb3J0cmFpdCAmIE1hYW5nIFRpa2thIC0tPgogIDxlbGxpcHNlIGN4PSI0MDAiIGN5PSI0NjAiIHJ4PSIxNDAiIHJ5PSIxODAiIGZpbGw9IiNlNWI4OTkiIHN0cm9rZT0idXJsKCNnb2xkKSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHBhdGggZD0iTTI1MCA0MzAgUTQwMCAyMjAgNTUwIDQzMCBRNTc1IDI2MCA0MDAgMjE1IFEyMjUgMjYwIDI1MCA0MzAgWiIgZmlsbD0iIzIzMDgwZSIvPgogIDxwYXRoIGQ9Ik00MDAgMjQ1IEw0MDAgMzMwIiBzdHJva2U9InVybCgjZ29sZCkiIHN0cm9rZS13aWR0aD0iNSIvPgogIDxjaXJjbGUgY3g9IjQwMCIgY3k9IjM0MCIgcj0iMTYiIGZpbGw9InVybCgjZ29sZCkiIHN0cm9rZT0iIzVhMGYxZiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPGNpcmNsZSBjeD0iNDAwIiBjeT0iMzkwIiByPSI5IiBmaWxsPSIjOGIxOTMwIi8+CiAgPHBhdGggZD0iTTMyNSA0MzUgUTM1MiA0MTggMzc1IDQzNSBNNDI1IDQzNSBRNDQ4IDQxOCA0NzUgNDM1IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMzA4MGUiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTM2MCA1NDUgUTQwMCA1NzUgNDQwIDU0NSBRNDAwIDU2MCAzNjAgNTQ1IFoiIGZpbGw9IiM4YjE5MzAiLz4KICA8IS0tIEJyaWRhbCBWZWlsIEFyY2ggLS0+CiAgPHBhdGggZD0iTTE4MCA3NjAgUTI0MCAyNDAgNDAwIDE4MCBRNTYwIDI0MCA2MjAgNzYwIiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZ29sZCkiIHN0cm9rZS13aWR0aD0iOCIgb3BhY2l0eT0iMC44Ii8+CiAgPHRleHQgeD0iNDAwIiB5PSI5MTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmYWYzZTMiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLCBzZXJpZiIgZm9udC1zaXplPSIyMiIgbGV0dGVyLXNwYWNpbmc9IjQiIG9wYWNpdHk9IjAuODUiPlJPWUFMIEJSSURBTCBNQUtFVVA8L3RleHQ+CiAgPHRleHQgeD0iNDAwIiB5PSI5NDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNkOGI0NmEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBsZXR0ZXItc3BhY2luZz0iMyIgb3BhY2l0eT0iMC43NSI+UExBQ0VIT0xERVIgU1RVRElPIFBSRVZJRVc8L3RleHQ+Cjwvc3ZnPgo="
+              alt="Indian bridal fashion model framed inside the REVATHI golden arch"
+              width="720"
+              height="960"
+              fetchpriority="high"
+            />
+            <span id="hero-placeholder-tag" class="placeholder-tag">Placeholder</span>
+          </div>
+        </div>
+
+        <!-- Staggered REVATHI Brand Title, Tagline & 3 Intro Lines -->
+        <div class="hero-content">
+          <div class="hero-eyebrow hero-stagger">
+            <span class="gold-ornament">✦</span>
+            <span id="hero-eyebrow-text">Heritage Luxury • Couture • Beauty Sanctuary</span>
+          </div>
+
+          <h1 class="hero-title hero-stagger">
+            <span class="title-main" id="hero-brand-name">REVATHI</span>
+            <span class="title-sub" id="hero-brand-tagline">Boutique &amp; Beauty Studio</span>
+          </h1>
+
+          <div class="hero-intro-lines">
+            <p class="hero-intro-line hero-stagger">Heirloom silk sarees, bespoke bridal blouses &amp; custom designer chudithars.</p>
+            <p class="hero-intro-line hero-stagger">Restorative Ayurvedic skin rituals &amp; luminous bridal makeup artistry.</p>
+            <p class="hero-intro-line hero-stagger">Step inside our interactive 3D Boutique and adjoining Beauty Parlour.</p>
+          </div>
+
+          <div class="hero-cta-group hero-stagger">
+            <a href="#virtual-store" class="btn btn-gold" data-nav-target="boutique">Enter 3D Boutique</a>
+            <a href="#gallery" class="btn btn-outline-ivory" data-nav-target="gallery">Explore Gallery</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reversible Runway Mount (activated only when features.runway = true in js/config.js) -->
+    <div id="runway-mount" hidden></div>
+
+    <!-- =====================================================================
+         GALLERY SECTION (Dresses, Blouse Designs, Bridal Makeup, Beauty Services)
+         ===================================================================== -->
+    <section id="gallery" class="gallery-section section-pad">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Curated Showcase</p>
+          <h2 class="section-title">Couture &amp; Bridal Gallery</h2>
+          <p class="section-subtitle">
+            Discover bespoke dresses, zardosi blouse designs, bridal makeup looks, and restorative beauty services. Hover to inspect texture and depth.
+          </p>
+          <p class="sample-price-note">
+            Note: All prices shown are <strong>Sample Prices</strong> until final boutique &amp; studio pricing is published.
+          </p>
+        </div>
+
+        <div class="gallery-filters" role="tablist" aria-label="Gallery Category Filters">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-filter="dresses" role="tab" aria-selected="false">Dresses</button>
+          <button type="button" class="filter-btn" data-filter="blouses" role="tab" aria-selected="false">Blouse Designs</button>
+          <button type="button" class="filter-btn" data-filter="bridal-makeup" role="tab" aria-selected="false">Bridal Makeup</button>
+          <button type="button" class="filter-btn" data-filter="beauty-services" role="tab" aria-selected="false">Beauty Services</button>
+        </div>
+
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SIGNATURE COLLECTIONS SECTION
+         ===================================================================== -->
+    <section id="collections" class="collections-section section-pad">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Bespoke Craft</p>
+          <h2 class="section-title">Signature Collections</h2>
+          <p class="section-subtitle">
+            Custom blouse stitching, bridal maggam artistry, designer chudithars, heritage silk sarees, and made-to-measure couture.
+          </p>
+        </div>
+        <div id="collections-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         BEAUTY SERVICES SECTION
+         ===================================================================== -->
+    <section id="services" class="services-section section-pad">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Beauty Studio</p>
+          <h2 class="section-title">Beauty &amp; Bridal Services</h2>
+          <p class="section-subtitle">
+            Restorative Ayurvedic facials, bridal makeup &amp; saree draping, floral hair styling, and complete wedding packages.
+          </p>
+        </div>
+        <div id="services-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         RUNWAY & COLLECTION VIDEOS (/assets/video/*.mp4 - renders when present)
+         ===================================================================== -->
+    <section id="video-showcase" class="video-showcase-section section-pad" hidden>
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker light">Couture Motion</p>
+          <h2 class="section-title light">Runway &amp; Studio Films</h2>
+          <p class="section-subtitle" style="color: rgba(250, 243, 227, 0.82);">
+            Explore silk drapes, bridal chudithars, and modern silhouettes in motion.
+          </p>
+        </div>
+        <div id="video-showcase-grid" class="video-showcase-grid"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         BEFORE / AFTER CUSTOMER RESULTS (Renders ONLY when real pairs exist in config.js)
+         ===================================================================== -->
+    <section id="results" class="results-section section-pad" hidden>
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Verified Studio Transformations</p>
+          <h2 class="section-title">Real Client Results</h2>
+          <p class="section-subtitle">
+            Drag the comparison slider to preview genuine bridal and beauty transformations from our studio.
+          </p>
+        </div>
+        <div id="results-grid" class="results-grid"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SCROLL TRANSITION: ARCH DOORWAY EXPANDING INTO 3D STORE
+         ===================================================================== -->
+    <section id="arch-transition" class="arch-transition-section" aria-label="Archway Transition to 3D Store">
+      <div class="arch-sticky-stage">
+        <div class="arch-bg-pattern" aria-hidden="true"></div>
+
+        <div class="arch-copy-layer">
+          <p class="section-kicker light">Virtual Showroom</p>
+          <h2 class="arch-heading">Walk Through the Golden Arch</h2>
+          <p class="arch-subtext">
+            Scroll to expand the showroom portal, then click the boutique entrance doors to step onto our red carpet and explore in 3D.
+          </p>
+        </div>
+
+        <div id="arch-doorway" class="arch-doorway">
+          <div class="arch-portal-preview">
+            <svg viewBox="0 0 400 520" class="arch-frame-svg" aria-hidden="true">
+              <path d="M24 520 L24 220 C24 115 110 55 200 18 C290 55 376 115 376 220 L376 520" fill="none" stroke="#d8b46a" stroke-width="5" />
+              <path d="M40 520 L40 226 C40 130 120 75 200 40 C280 75 360 130 360 226 L360 520" fill="none" stroke="#f5deb0" stroke-width="1.6" stroke-dasharray="6 5" />
+            </svg>
+            <div class="arch-portal-interior">
+              <span class="portal-monogram">REVATHI</span>
+              <p>3D Boutique &amp; Beauty Parlour</p>
+              <a href="#virtual-store" class="btn btn-gold btn-sm" data-nav-target="boutique">Step Inside Showroom</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3D VIRTUAL STORE (BOUTIQUE + BEAUTY PARLOUR)
+         ===================================================================== -->
+    <section id="virtual-store" class="virtual-store-section" aria-label="Interactive 3D Boutique and Beauty Parlour">
+      <div id="store-viewport" class="store-viewport">
+        <canvas id="store-canvas" class="store-canvas" tabindex="0" aria-label="Interactive 3D Boutique and Beauty Parlour. Drag, touch, or use arrow keys to look around."></canvas>
+
+        <!-- Top HUD Bar -->
+        <div class="store-hud-top">
+          <div class="hud-left-group">
+            <div class="room-indicator" id="room-indicator">
+              <span class="room-dot"></span>
+              <span id="room-status-label">Boutique Entrance — Click doors to step inside</span>
+            </div>
+
+            <button id="back-to-site-btn" class="hud-pill-btn secondary" type="button" title="Scroll back to website">
+              ↑ Back to site
+            </button>
+          </div>
+
+          <div class="store-hud-actions">
+            <!-- Quality Tier Switcher -->
+            <label class="quality-select-wrap" for="quality-tier-select" title="Graphics Quality">
+              <span>Quality</span>
+              <select id="quality-tier-select" aria-label="3D Graphics Quality Tier">
+                <option value="high">High</option>
+                <option value="medium">Medium</option>
+                <option value="low">Low</option>
+              </select>
+            </label>
+
+            <button id="enter-doors-btn" class="hud-pill-btn" type="button">
+              Open Doors &amp; Enter
+            </button>
+            <button id="reset-camera-btn" class="hud-pill-btn secondary" type="button">
+              Reset View
+            </button>
+          </div>
+        </div>
+
+        <!-- Carpet Walk Controls (visible after entering the boutique) -->
+        <div id="walk-controls" class="walk-controls" hidden aria-label="Walk along the carpet">
+          <button id="walk-forward-btn" class="walk-btn" type="button" title="Walk Forward" aria-label="Walk Forward">▲</button>
+          <button id="walk-backward-btn" class="walk-btn" type="button" title="Walk Backward" aria-label="Walk Backward">▼</button>
+        </div>
+
+        <!-- REQUIRED LEFT-SIDE BUTTON: Appears after entering boutique -->
+        <button
+          id="parlour-switch-btn"
+          class="parlour-left-btn"
+          type="button"
+          hidden
+          aria-label="Enter Beauty Parlour"
+        >
+          <span class="parlour-btn-icon" aria-hidden="true">✦</span>
+          <span id="parlour-switch-label">ENTER BEAUTY PARLOUR</span>
+        </button>
+
+        <!-- Subtle Controls Hint -->
+        <div id="store-controls-hint" class="store-controls-hint">
+          <span>Click entrance doors to enter • Drag to look around • Click any dress, saree, or beauty product</span>
+        </div>
+
+        <!-- Hover Tooltip -->
+        <div id="store-hover-tooltip" class="store-hover-tooltip" aria-hidden="true"></div>
+
+        <!-- Reusable Product Info Panel (Desktop Side Panel / Mobile Bottom Sheet) -->
+        <aside id="product-info-panel" class="product-info-panel" aria-hidden="true" aria-labelledby="info-panel-title">
+          <button id="info-panel-close" class="info-close-btn" type="button" aria-label="Close product details">
+            &times;
+          </button>
+          <div class="info-panel-media" id="info-panel-media">
+            <img id="info-panel-image" alt="" width="800" height="1000" loading="lazy" hidden />
+            <div id="info-panel-emoji-card" class="emoji-fallback-card" hidden>
+              <span id="info-panel-emoji" class="emoji-symbol" aria-hidden="true">👗</span>
+              <span id="info-panel-emoji-label" class="emoji-sublabel">3D Studio Preview</span>
+            </div>
+            <span id="info-panel-placeholder-tag" class="placeholder-tag" hidden>Placeholder</span>
+            <span id="info-panel-room-badge" class="info-room-badge">3D Boutique</span>
+          </div>
+          <div class="info-panel-body">
+            <p id="info-panel-category" class="info-category"></p>
+            <h3 id="info-panel-title" class="info-title"></h3>
+            <p id="info-panel-desc" class="info-desc"></p>
+
+            <div id="info-panel-usage-wrap" class="info-usage-box" hidden>
+              <span class="usage-label">Care &amp; Usage</span>
+              <p id="info-panel-usage" class="info-usage"></p>
+            </div>
+
+            <div class="info-price-row">
+              <span class="sample-badge">Sample Price</span>
+              <strong id="info-panel-price" class="info-price"></strong>
+            </div>
+
+            <div class="info-panel-actions">
+              <button id="info-panel-add-btn" class="btn btn-gold" type="button">Add to Cart</button>
+              <button id="info-panel-book-btn" class="btn btn-outline-maroon" type="button">Book Studio Visit</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         ABOUT US SECTION
+         ===================================================================== -->
+    <section id="about" class="about-section section-pad">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="about-arch-card">
+            <img
+              id="about-showcase-img"
+              src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgMTAwMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMzYzA5MTQiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjNmIxNDI2Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJnb2xkIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNmN2UyYjAiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1MCUiIHN0b3AtY29sb3I9IiNkOGI0NmEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjYTg4MTM2Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJzaWxrIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM4YjE5MzAiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiM1YTBmMWYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjM2IwNzEyIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjEwMDAiIGZpbGw9InVybCgjYmcpIi8+CiAgPHJlY3QgeD0iMjgiIHk9IjI4IiB3aWR0aD0iNzQ0IiBoZWlnaHQ9Ijk0NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2dvbGQpIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9IjAuNTUiLz4KICA8cGF0aCBkPSJNMTIwIDk3MiBMMTIwIDI2MCBRNDAwIDcwIDY4MCAyNjAgTDY4MCA5NzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNnb2xkKSIgc3Ryb2tlLXdpZHRoPSIyLjUiIG9wYWNpdHk9IjAuNDUiLz4KICA8IS0tIERyYXBlZCBLYW5qZWV2YXJhbSBTYXJlZSBTaWxob3VldHRlIC0tPgogIDxwYXRoIGQ9Ik0zNTAgMjIwIEw0NTAgMjIwIEw0NzAgMzQwIEwzMzAgMzQwIFoiIGZpbGw9InVybCgjc2lsaykiIHN0cm9rZT0idXJsKCNnb2xkKSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHBhdGggZD0iTTMzMCAzNDAgUTQwMCAzNzAgNDcwIDM0MCBMNTg1IDgzMCBRNDAwIDg4NSAyMTUgODMwIFoiIGZpbGw9InVybCgjc2lsaykiLz4KICA8cGF0aCBkPSJNMzQwIDIzMCBDMjcwIDM1MCAyNTAgNTYwIDIyNSA4MTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNnb2xkKSIgc3Ryb2tlLXdpZHRoPSIxNCIgb3BhY2l0eT0iMC44NSIvPgogIDxwYXRoIGQ9Ik0yMTUgNzg1IFE0MDAgODQ1IDU4NSA3ODUgTDU5NSA4MzAgUTQwMCA4OTAgMjA1IDgzMCBaIiBmaWxsPSJ1cmwoI2dvbGQpIi8+CiAgPGcgc3Ryb2tlPSIjZmFmM2UzIiBzdHJva2Utb3BhY2l0eT0iMC4zNSIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjUiPgogICAgPHBhdGggZD0iTTM2NSAzODAgTDMxMCA3ODUiLz48cGF0aCBkPSJNMzk1IDM4NSBMMzcwIDc5NSIvPjxwYXRoIGQ9Ik00MjUgMzg1IEw0MzUgNzk1Ii8+PHBhdGggZD0iTTQ1NSAzODAgTDUwNSA3ODUiLz4KICA8L2c+CiAgPHRleHQgeD0iNDAwIiB5PSI5MjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmYWYzZTMiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLCBzZXJpZiIgZm9udC1zaXplPSIyMiIgbGV0dGVyLXNwYWNpbmc9IjQiIG9wYWNpdHk9IjAuODUiPktBTkpFRVZBUkFNIFNJTEsgU0FSRUU8L3RleHQ+CiAgPHRleHQgeD0iNDAwIiB5PSI5NTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNkOGI0NmEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBsZXR0ZXItc3BhY2luZz0iMyIgb3BhY2l0eT0iMC43NSI+UExBQ0VIT0xERVIgU1RVRElPIFBSRVZJRVc8L3RleHQ+Cjwvc3ZnPgo="
+              alt="Handwoven deep maroon Kanjeevaram silk saree with antique gold zari border from REVATHI"
+              width="800"
+              height="1000"
+              loading="lazy"
+            />
+            <span id="about-placeholder-tag" class="placeholder-tag">Placeholder</span>
+            <div class="about-card-caption">
+              <span>Indian Luxury Atelier</span>
+              <strong>Couture Silks • Bridal Beauty</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <p class="section-kicker">Our Heritage</p>
+          <h2 class="section-title">The World of REVATHI</h2>
+          <p class="about-lead">
+            REVATHI unites heirloom Indian textile mastery with serene bridal beauty care inside one luminous maroon-and-gold destination.
+          </p>
+          <p id="about-story-body">
+            Walk down our showroom carpet to inspect modern couture gowns, 14 curated festive dresses, and temple-bordered silk sarees. Step through our golden archway into the adjoining Beauty Parlour to explore botanical creams, serums, hair elixirs, and bridal makeup essentials.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <span class="pillar-icon">❖</span>
+              <div>
+                <h4>Boutique Couture</h4>
+                <p>Handpicked sarees, modern gowns &amp; bespoke bridal blouse tailoring.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-icon">✦</span>
+              <div>
+                <h4>Beauty Parlour</h4>
+                <p>Ayurvedic skincare rituals, hair treatments &amp; bridal studio artistry.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         WHATSAPP BOOKING SECTION
+         ===================================================================== -->
+    <section id="booking" class="booking-section section-pad">
+      <div class="container">
+        <div class="booking-card">
+          <div class="booking-intro">
+            <p class="section-kicker light">Concierge Appointments</p>
+            <h2 class="section-title light">WhatsApp Studio Booking</h2>
+            <p>
+              Reserve a private bridal consultation, saree draping session, custom blouse measurement, or parlour ritual. Your details open directly in WhatsApp with a prefilled message.
+            </p>
+            <ul class="booking-highlights">
+              <li>✦ Instant confirmation via WhatsApp</li>
+              <li>✦ Private showroom &amp; bridal trials</li>
+              <li>✦ Tailored skincare &amp; haircare consultations</li>
+            </ul>
+          </div>
+
+          <form id="whatsapp-booking-form" class="booking-form" novalidate>
+            <div class="form-group">
+              <label for="booking-name">Your Full Name</label>
+              <input type="text" id="booking-name" name="name" placeholder="e.g., Ananya Sharma" required />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="booking-service">Select Service</label>
+                <select id="booking-service" name="service" required>
+                  <option value="">Choose a service…</option>
+                  <option value="Bridal Makeup & Saree Draping">Bridal Makeup &amp; Saree Draping</option>
+                  <option value="Custom Blouse Stitching & Zardosi">Custom Blouse Stitching &amp; Zardosi</option>
+                  <option value="Boutique Dress & Saree Styling">Boutique Dress &amp; Saree Styling</option>
+                  <option value="Ayurvedic Facial & Skin Ritual">Ayurvedic Facial &amp; Skin Ritual</option>
+                  <option value="Hair Spa & Botanical Care">Hair Spa &amp; Botanical Care</option>
+                  <option value="Complete Bridal Studio Package">Complete Bridal Studio Package</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="booking-date">Preferred Date</label>
+                <input type="date" id="booking-date" name="date" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="booking-message">Message / Notes</label>
+              <textarea id="booking-message" name="message" rows="3" placeholder="Share event dates, colour preferences, or beauty ritual requests…"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-full">
+              Book Appointment on WhatsApp
+            </button>
+            <p class="booking-inquiry-note">This is an inquiry, not a confirmed appointment.</p>
+            <p id="booking-form-feedback" class="form-feedback" role="alert"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         CONTACT & FOOTER
+         ===================================================================== -->
+    <footer id="contact" class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo footer-logo">
+            <span class="brand-crest" aria-hidden="true">R</span>
+            <span class="brand-text">
+              <strong>REVATHI</strong>
+              <small>Boutique &amp; Beauty Studio</small>
+            </span>
+          </div>
+          <p class="footer-desc">
+            A glowing Indian luxury destination uniting couture fashion and serene beauty rituals.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Visit the Studio</h4>
+          <p id="footer-location">Not configured</p>
+          <p id="footer-hours">Not configured</p>
+          <p id="footer-maps-wrap" hidden>
+            <a id="footer-maps" class="btn btn-outline-ivory btn-sm" href="#" target="_blank" rel="noopener noreferrer">Get Directions ↗</a>
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <p id="footer-phone-wrap"><span class="footer-label">Phone: </span><a id="footer-phone" href="#">Not configured</a></p>
+          <p id="footer-email-wrap" hidden><a id="footer-email" href="#"></a></p>
+          <p id="footer-instagram-wrap" hidden><a id="footer-instagram" href="#" target="_blank" rel="noopener noreferrer">Instagram ↗</a></p>
+          <p><a id="footer-whatsapp-link" href="#booking" data-nav-target="booking">WhatsApp Concierge</a></p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#gallery" data-nav-target="gallery">Gallery</a></li>
+            <li><a href="#virtual-store" data-nav-target="boutique">3D Boutique</a></li>
+            <li><a href="#virtual-store" data-nav-target="parlour">3D Beauty Parlour</a></li>
+            <li><a href="#about" data-nav-target="about">About Us</a></li>
+            <li id="footer-replay-item" hidden><a href="#" id="replay-intro-link">Replay intro</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom container">
+        <p>&copy; <span id="current-year"></span> REVATHI – Boutique &amp; Beauty Studio. All rights reserved.</p>
+        <p class="footer-disclaimer">Placeholder imagery &amp; Sample Prices displayed until final catalog updates.</p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- =====================================================================
+       REUSABLE CART DRAWER
+       ===================================================================== -->
+  <div id="cart-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="cart-drawer" class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" aria-hidden="true">
+    <div class="cart-header">
+      <div>
+        <h2 id="cart-drawer-title">Your Atelier Bag</h2>
+        <p class="cart-sample-note">Totals reflect Sample Prices</p>
+      </div>
+      <button id="cart-close-btn" class="cart-close-btn" type="button" aria-label="Close Cart">&times;</button>
+    </div>
+
+    <div id="cart-items-container" class="cart-items-container"></div>
+
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Estimated Subtotal (Sample Price)</span>
+        <strong id="cart-total-amount">₹0</strong>
+      </div>
+      <div class="cart-footer-actions">
+        <button id="cart-whatsapp-btn" class="btn btn-gold btn-full" type="button">
+          Order via WhatsApp
+        </button>
+        <button id="cart-clear-btn" class="btn btn-outline-maroon btn-full" type="button">
+          Clear Bag
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Gallery Lightbox Modal -->
+  <div id="gallery-lightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <button id="lightbox-close-btn" class="info-close-btn" type="button" aria-label="Close Lightbox">&times;</button>
+      <div class="lightbox-media">
+        <img id="lightbox-image" alt="" width="800" height="1000" loading="lazy" />
+        <span id="lightbox-placeholder-tag" class="placeholder-tag" hidden>Placeholder</span>
+      </div>
+      <div class="lightbox-body">
+        <p id="lightbox-category" class="info-category"></p>
+        <h2 id="lightbox-title" class="info-title"></h2>
+        <p id="lightbox-desc" class="info-desc"></p>
+        <div id="lightbox-usage-wrap" class="info-usage-box" hidden>
+          <span class="usage-label">Care &amp; Details</span>
+          <p id="lightbox-usage" class="info-usage"></p>
+        </div>
+        <div class="info-price-row">
+          <span class="sample-badge">Sample Price</span>
+          <strong id="lightbox-price" class="info-price"></strong>
+        </div>
+        <div class="info-panel-actions">
+          <button id="lightbox-action-btn" class="btn btn-gold" type="button">Add to Cart</button>
+        </div>
+        <div class="lightbox-nav-row">
+          <button id="lightbox-prev-btn" class="btn btn-outline-maroon btn-sm" type="button" aria-label="Previous item">← Prev</button>
+          <button id="lightbox-next-btn" class="btn btn-outline-maroon btn-sm" type="button" aria-label="Next item">Next →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Concierge Button -->
+  <a
+    id="floating-whatsapp-btn"
+    class="floating-whatsapp-btn"
+    href="#booking"
+    aria-label="Chat on WhatsApp with REVATHI"
+    title="WhatsApp Concierge"
+  >
+    <span aria-hidden="true">💬</span>
+    <span id="floating-wa-label">WhatsApp</span>
+  </a>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+</body>
+</html>

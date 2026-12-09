@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf3e3"/>
+      <stop offset="100%" stop-color="#eadbc0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2d594"/>
+      <stop offset="100%" stop-color="#a57b2f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="944" fill="none" stroke="#5a0f1f" stroke-width="2" opacity="0.3"/>
+  <!-- Lotus Bowl & Botanical Spa Ritual -->
+  <circle cx="400" cy="440" r="190" fill="none" stroke="url(#gold)" stroke-width="2" stroke-dasharray="8 8"/>
+  <path d="M400 320 C445 385 450 475 400 535 C350 475 355 385 400 320 Z" fill="#5a0f1f" opacity="0.9"/>
+  <path d="M385 520 C310 475 275 415 290 355 C345 380 375 445 385 520 Z" fill="#7c192d" opacity="0.8"/>
+  <path d="M415 520 C490 475 525 415 510 355 C455 380 425 445 415 520 Z" fill="#7c192d" opacity="0.8"/>
+  <path d="M265 565 Q400 660 535 565 Z" fill="url(#gold)"/>
+  <text x="400" y="910" text-anchor="middle" fill="#5a0f1f" font-family="Georgia, serif" font-size="22" letter-spacing="4">AYURVEDIC GLOW RITUAL</text>
+  <text x="400" y="942" text-anchor="middle" fill="#8c6420" font-family="sans-serif" font-size="13" letter-spacing="3">PLACEHOLDER STUDIO PREVIEW</text>
+</svg>

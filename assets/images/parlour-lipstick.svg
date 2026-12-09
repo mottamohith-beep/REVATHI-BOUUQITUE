@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c0914"/>
+      <stop offset="100%" stop-color="#611224"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbe7b8"/>
+      <stop offset="100%" stop-color="#a57b2f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="944" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.5"/>
+  <!-- Gold Lipstick Bullet + Shimmer Compact -->
+  <g transform="translate(260,255)">
+    <path d="M40 120 L110 75 L110 210 L40 210 Z" fill="#8b1930"/>
+    <rect x="30" y="210" width="90" height="95" fill="url(#gold)"/>
+    <rect x="22" y="305" width="106" height="175" rx="8" fill="#23050c" stroke="url(#gold)" stroke-width="4"/>
+  </g>
+  <g transform="translate(470,470)">
+    <circle cx="80" cy="110" r="115" fill="#23050c" stroke="url(#gold)" stroke-width="6"/>
+    <circle cx="80" cy="110" r="85" fill="#d8b46a" opacity="0.85"/>
+  </g>
+  <text x="400" y="910" text-anchor="middle" fill="#faf3e3" font-family="Georgia, serif" font-size="22" letter-spacing="4" opacity="0.85">BRIDAL LIP &amp; SHIMMER KIT</text>
+  <text x="400" y="942" text-anchor="middle" fill="#d8b46a" font-family="sans-serif" font-size="13" letter-spacing="3" opacity="0.75">PLACEHOLDER PRODUCT PREVIEW</text>
+</svg>
